@@ -1,0 +1,459 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .blue {
+    --background: 210 100% 97%;
+    --foreground: 210 100% 10%;
+
+    --card: 210 100% 98%;
+    --card-foreground: 210 100% 10%;
+
+    --popover: 210 100% 98%;
+    --popover-foreground: 210 100% 10%;
+
+    --primary: 210 100% 50%;
+    --primary-foreground: 210 100% 98%;
+
+    --secondary: 210 30% 90%;
+    --secondary-foreground: 210 100% 10%;
+
+    --muted: 210 30% 90%;
+    --muted-foreground: 210 25% 40%;
+
+    --accent: 210 30% 90%;
+    --accent-foreground: 210 100% 10%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 90%;
+    --input: 210 30% 90%;
+    --ring: 210 100% 50%;
+  }
+
+  .green {
+    --background: 150 100% 97%;
+    --foreground: 150 100% 10%;
+
+    --card: 150 100% 98%;
+    --card-foreground: 150 100% 10%;
+
+    --popover: 150 100% 98%;
+    --popover-foreground: 150 100% 10%;
+
+    --primary: 150 100% 40%;
+    --primary-foreground: 150 100% 98%;
+
+    --secondary: 150 30% 90%;
+    --secondary-foreground: 150 100% 10%;
+
+    --muted: 150 30% 90%;
+    --muted-foreground: 150 25% 40%;
+
+    --accent: 150 30% 90%;
+    --accent-foreground: 150 100% 10%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 30% 90%;
+    --input: 150 30% 90%;
+    --ring: 150 100% 40%;
+  }
+
+  .purple {
+    --background: 270 100% 97%;
+    --foreground: 270 100% 10%;
+
+    --card: 270 100% 98%;
+    --card-foreground: 270 100% 10%;
+
+    --popover: 270 100% 98%;
+    --popover-foreground: 270 100% 10%;
+
+    --primary: 270 100% 50%;
+    --primary-foreground: 270 100% 98%;
+
+    --secondary: 270 30% 90%;
+    --secondary-foreground: 270 100% 10%;
+
+    --muted: 270 30% 90%;
+    --muted-foreground: 270 25% 40%;
+
+    --accent: 270 30% 90%;
+    --accent-foreground: 270 100% 10%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 30% 90%;
+    --input: 270 30% 90%;
+    --ring: 270 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  body.light {
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  }
+
+  body.dark {
+    background: linear-gradient(135deg, #2c3e50, #4a69bd);
+  }
+
+  body.blue {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+  }
+
+  body.green {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+  }
+
+  body.purple {
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(circle at 15% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 85% 30%, rgba(255, 255, 255, 0.15) 0%, transparent 50%);
+    animation: bgShift 15s ease-in-out infinite alternate;
+    z-index: -1;
+  }
+}
+
+@layer components {
+  .deepfake-gradient {
+    @apply bg-gradient-to-r from-deepfake to-deepfake-accent;
+  }
+  
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/30 shadow-lg;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    animation: cardFloat 6s ease-in-out infinite;
+  }
+
+  .glass-card:hover {
+    animation: cardHover 0.5s ease-out forwards;
+  }
+  
+  .deepfake-button {
+    @apply bg-deepfake text-white px-6 py-3 rounded-full font-medium shadow-lg
+           transition-all duration-300 hover:shadow-xl hover:scale-105 hover:bg-deepfake-dark
+           focus:outline-none focus:ring-2 focus:ring-deepfake-light;
+  }
+  
+  .headline-text {
+    @apply font-bold text-transparent bg-clip-text bg-gradient-to-r from-deepfake-dark to-deepfake;
+  }
+  
+  .section-title {
+    @apply text-3xl font-bold mb-6 text-center;
+  }
+
+  .desktop-nav {
+    @apply fixed top-0 left-0 right-0 z-50 px-4 py-4 bg-white/80 backdrop-blur-md border-b border-white/30 shadow-sm;
+  }
+  
+  .mobile-nav {
+    @apply fixed bottom-0 left-0 right-0 z-50 py-3 px-4 bg-white/80 backdrop-blur-md border-t border-white/30 shadow-sm;
+  }
+  
+  /* 3D animations and scene styles */
+  .perspective-container {
+    @apply relative overflow-hidden;
+    perspective: 1000px;
+  }
+  
+  .scene-3d {
+    transform-style: preserve-3d;
+  }
+  
+  .face-cube {
+    transform-style: preserve-3d;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+  }
+  
+  .face {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+  }
+  
+  .face-front { transform: translateZ(100px); }
+  .face-back { transform: rotateY(180deg) translateZ(100px); }
+  .face-left { transform: rotateY(-90deg) translateZ(100px); }
+  .face-right { transform: rotateY(90deg) translateZ(100px); }
+  .face-top { transform: rotateX(90deg) translateZ(100px); }
+  .face-bottom { transform: rotateX(-90deg) translateZ(100px); }
+  
+  .glitch-effect {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .glitch-effect::before,
+  .glitch-effect::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .glitch-effect::before {
+    left: 2px;
+    text-shadow: -1px 0 #ff00c1;
+    clip: rect(44px, 450px, 56px, 0);
+    animation: glitch-anim 5s infinite linear alternate-reverse;
+  }
+  
+  .glitch-effect::after {
+    left: -2px;
+    text-shadow: -1px 0 #00fff9;
+    clip: rect(24px, 450px, 36px, 0);
+    animation: glitch-anim2 5s infinite linear alternate-reverse;
+  }
+
+  /* Enhanced 3D and Background Animations */
+
+  .floating-particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .particle {
+    position: absolute;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    border-radius: 50%;
+    opacity: 0.1;
+    animation: float 20s infinite linear;
+  }
+
+  /* Enhanced Hero Section */
+  .hero-title {
+    animation: heroReveal 1.5s ease-out forwards;
+  }
+
+  /* Pulse Glow Effect */
+  .pulse-glow {
+    animation: pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+
+@keyframes glitch-anim {
+  0% { clip: rect(15px, 9999px, 10px, 0); }
+  20% { clip: rect(15px, 9999px, 30px, 0); }
+  40% { clip: rect(45px, 9999px, 70px, 0); }
+  60% { clip: rect(25px, 9999px, 5px, 0); }
+  80% { clip: rect(85px, 9999px, 100px, 0); }
+  100% { clip: rect(35px, 9999px, 50px, 0); }
+}
+
+@keyframes glitch-anim2 {
+  0% { clip: rect(65px, 9999px, 100px, 0); }
+  20% { clip: rect(25px, 9999px, 40px, 0); }
+  40% { clip: rect(5px, 9999px, 20px, 0); }
+  60% { clip: rect(85px, 9999px, 95px, 0); }
+  80% { clip: rect(45px, 9999px, 50px, 0); }
+  100% { clip: rect(15px, 9999px, 35px, 0); }
+}
+
+@keyframes bgShift {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) scale(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(15px) rotate(-2deg);
+  }
+}
+
+@keyframes ripple {
+  0% {
+    box-shadow: 0 0 0 0 rgba(116, 235, 213, 0.1),
+                  0 0 0 20px rgba(116, 235, 213, 0.1),
+                  0 0 0 40px rgba(116, 235, 213, 0.1);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(116, 235, 213, 0.1),
+                  0 0 0 40px rgba(116, 235, 213, 0.1),
+                  0 0 0 60px rgba(116, 235, 213, 0);
+  }
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateZ(20px) translateY(0px) rotateX(0deg);
+  }
+  50% {
+    transform: translateZ(30px) translateY(-10px) rotateX(2deg);
+  }
+}
+
+@keyframes cardHover {
+  to {
+    transform: translateZ(40px) scale(1.02);
+  }
+}
+
+@keyframes heroReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+    filter: blur(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 0.8;
+    filter: brightness(1.3);
+  }
+}
